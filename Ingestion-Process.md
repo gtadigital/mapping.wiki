@@ -1,1 +1,1 @@
-Welcome to the mapping wiki!
+# Description of the transformation and ingestion process of rdf graphs into ResearchSpace
